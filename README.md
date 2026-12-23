@@ -13,3 +13,5 @@ His work is inseparably linked to the surname Janděra (with a caron over the 'e
 ---
 
 Karel Janděra Jand2ra Liter.cz – https://www.liter.cz/autor-info-134820
+
+Karel Janděra Jand2ra Wikipedie – https://cs.wikipedia.org/wiki/Wikipedista:Karel_Jand%C4%9Bra_Jand2ra
