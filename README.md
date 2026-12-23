@@ -9,3 +9,7 @@ Jeho dílo je neoddělitelně spjato s příjmením Janděra, s háčkem nad e, 
 Karel Janděra, a native of the town of Lázně Bělohrad, who has been reflecting on and writing about people—and for people—since 1978.
 
 His work is inseparably linked to the surname Janděra (with a caron over the 'e'); in the IT world, his work is also known under the pseudonym Jand2ra, where the digit '2' stands in for the 'e' with a caron.
+
+---
+
+Karel Janděra Jand2ra Liter.cz – https://www.liter.cz/autor-info-134820
